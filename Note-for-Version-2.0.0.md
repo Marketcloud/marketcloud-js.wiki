@@ -15,3 +15,4 @@ The SDK has been updated with new features:
 
 ### List of incompatibilities
 * The SDK now has a constructor which has to be invoked, since the client is wrapped in a class `Marketcloud.Client`
+* The public key is now stored as the property `publicKey` inside the client instance instead of the previous `public` for the sake of clarity.
